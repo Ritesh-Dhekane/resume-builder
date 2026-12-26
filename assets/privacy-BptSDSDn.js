@@ -1,0 +1,1 @@
+import{t as e}from"./theme-X7lIYseT.js";e(document.body);

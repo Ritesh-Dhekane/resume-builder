@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ritesh-dhekane.github.io/resume-builder/sitemap.xml
