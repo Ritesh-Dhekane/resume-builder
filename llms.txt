@@ -1,0 +1,22 @@
+# Resume Builder
+
+> Build a one-page resume in your browser from a template and download it as an image or PDF.
+
+Resume Builder is a one-page resume maker that runs in your browser. It is for students, job seekers and anyone who needs a clean resume. Pick a template, fill in the form and watch the preview update. It is free and needs no sign-in. The premium PDF styles need a promo code.
+Built by Ritesh Dhekane, a full-stack developer in Pune (https://ritesh-dhekane.github.io/).
+
+## Features
+
+- Five templates: Jake's Resume, Classic, Two-Column, Bold and Minimal
+- Your content stays when you switch templates
+- Download the resume as an image or a standard PDF
+- Save a resume file and load it again later
+
+## Links
+
+- [Open the app](https://ritesh-dhekane.github.io/resume-builder/): template gallery and builder
+- [Privacy](https://ritesh-dhekane.github.io/resume-builder/privacy.html): what the site collects
+
+## Author
+
+- [Ritesh Dhekane](https://ritesh-dhekane.github.io/): portfolio

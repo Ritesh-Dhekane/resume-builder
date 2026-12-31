@@ -28,17 +28,50 @@
     document.documentElement.dataset.theme = 'light';
   }
 </script>
-<link rel="icon" type="image/svg+xml" href="/resume-builder/favicon.svg" />
+<link rel="icon" type="image/svg+xml" href="/resume-builder/favicon.svg" />
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Resume Builder",
+    "url": "https://ritesh-dhekane.github.io/resume-builder/",
+    "description": "Build a one-page resume in your browser from a template and download it as an image or PDF.",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Web",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "INR"
+    },
+    "author": {
+      "@type": "Person",
+      "name": "Ritesh Dhekane",
+      "url": "https://ritesh-dhekane.github.io/"
+    }
+  }
+</script>
   <script type="module" crossorigin src="/resume-builder/assets/main-CC8Omeja.js"></script>
   <link rel="modulepreload" crossorigin href="/resume-builder/assets/theme-X7lIYseT.js">
   <link rel="stylesheet" crossorigin href="/resume-builder/assets/theme-DPg61YzW.css">
 </head>
 <body>
+<noscript>
+  <h1>Resume Builder</h1>
+  <p>Resume Builder is a one-page resume maker that runs in your browser. It is for students, job seekers and anyone who needs a clean resume. Pick a template, fill in the form and watch the preview update.</p>
+  <ul>
+    <li>Five templates: Jake's Resume, Classic, Two-Column, Bold and Minimal</li>
+    <li>Your content stays when you switch templates</li>
+    <li>Download the resume as an image or a standard PDF</li>
+    <li>Save a resume file and load it again later</li>
+  </ul>
+  <p>It is free and needs no sign-in. The premium PDF styles need a promo code.</p>
+  <p>Built by <a href="https://ritesh-dhekane.github.io/">Ritesh Dhekane</a>, a full-stack developer in Pune.</p>
+</noscript>
 <main id="app"></main>
 <footer class="site-footer">
   <a href="./privacy.html">Privacy</a>
   <span aria-hidden="true">·</span>
   <span>Made with ♥ by <a href="https://ritesh-dhekane.github.io/">Ritesh Dhekane</a></span>
-</footer>
+</footer>
 </body>
 </html>
